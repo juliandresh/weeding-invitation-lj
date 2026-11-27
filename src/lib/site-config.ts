@@ -16,7 +16,7 @@ export const FECHA_BODA = new Date("2026-12-26T16:00:00");
 // de 2026 (se amplió desde el 2 de noviembre el 2026-11-07). Oculta el
 // formulario pasada esta fecha. Debe coincidir con `rsvp_fecha_limite` en
 // la tabla `configuracion_sitio`, que es la que bloquea el envío en la base.
-export const RSVP_FECHA_LIMITE = new Date("2026-11-15T23:59:59-05:00");
+export const RSVP_FECHA_LIMITE = new Date("2026-11-29T23:59:59-05:00");
 
 // Aviso sutil de exclusividad — la invitación solo incluye a las personas
 // detalladas en ella (según cupos del invitado), sin acompañantes
